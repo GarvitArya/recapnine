@@ -1,0 +1,3 @@
+RecapNine Privacy Policy
+
+RecapNine does not collect, store on external servers, sell, or share any personal data. All Instagram post metadata (post codes, dates, captions, like counts, view counts, and thumbnails) is read strictly locally inside your browser while you browse and is held temporarily in chrome.storage.local until you click Clear or uninstall the extension. No analytics, tracking, cookies, or authentication tokens are accessed or transmitted. Contact: garvitarya1994@gmail.com
